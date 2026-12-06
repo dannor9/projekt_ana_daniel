@@ -13,7 +13,8 @@ navLinks.forEach((link) => {
 
 // Kontaktformulär validering
 document.getElementById('contactForm').addEventListener('submit', function(event) {
-    event.preventDefault();
+    event.preventDefault(); // Hindrar formulär att gå tillbaka till Link1.
+
 
     const nameInput = document.getElementById('contactName');
     const emailInput = document.getElementById('contactEmail');
