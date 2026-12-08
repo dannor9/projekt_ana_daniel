@@ -1,4 +1,4 @@
-// Stänger dropdown vid klick
+// Stänger dropdown vid klick!
 const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
 const navbarCollapse = document.getElementById('navbarNavDropdown');
 

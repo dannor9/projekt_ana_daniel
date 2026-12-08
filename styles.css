@@ -6,6 +6,7 @@ body {
     overflow-x: hidden;
 }
 
+/* Bakgrund av innehåll */
 body::before {
     position: fixed;
     top: 0;

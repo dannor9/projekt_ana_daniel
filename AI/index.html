@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Paws – Hunddagis</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🐾 Happy Paws</div>
+
+    <nav id="navbar">
+        <a href="#hem">Hem</a>
+        <a href="#omoss">Om oss</a>
+        <a href="#aktiviteter">Aktiviteter</a>
+        <a href="#galleri">Galleri</a>
+        <a href="#priser">Priser</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <a href="#boka" class="nav-button">Boka plats</a>
+
+    <button id="menuButton" aria-label="Öppna meny">☰</button>
+</header>
+
+<!-- STARTSIDA -->
+
+<section class="hero" id="hem">
+
+    <div class="hero-content">
+        <p>VÄLKOMMEN TILL HAPPY PAWS</p>
+
+        <h1>En lycklig dag för din bästa vän!</h1>
+
+        <p>
+            Ett tryggt och kärleksfullt hunddagis.
+            Här får hundarna leka, promenera och träffa nya vänner.
+        </p>
+
+        <a href="#kontakt" class="button">Kontakta oss</a>
+    </div>
+
+</section>
+
+<!-- OM OSS -->
+
+<section class="about" id="omoss">
+
+    <div class="about-text">
+        <p class="subtitle">LÄR KÄNNA OSS</p>
+
+        <h2>Vi tar hand om din bästa vän</h2>
+
+        <p>
+            På Happy Paws vill vi att varje hund ska känna sig
+            trygg, älskad och välkommen.
+
+            Vi erbjuder en rolig miljö med lek, promenader,
+            aktiviteter och vila.
+        </p>
+
+        <a href="#aktiviteter" class="button">Upptäck mer</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=900"
+         alt="Två glada hundar">
+
+</section>
+
+<!-- AKTIVITETER -->
+
+<section class="activities" id="aktiviteter">
+
+    <h2>Vad gör hundarna hos oss?</h2>
+
+    <div class="activity-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=700"
+                 alt="Hund som leker">
+
+            <h3>🐕 Lek och gemenskap</h3>
+
+            <p>Hundarna får leka och umgås med andra hundar.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551717743-49959800b1f6?w=700"
+                 alt="Hund på promenad">
+
+            <h3>🌳 Promenader</h3>
+
+            <p>Vi går promenader och upptäcker naturen.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?w=700"
+                 alt="Hundträning">
+
+            <h3>🎾 Träning och lek</h3>
+
+            <p>Roliga aktiviteter som stimulerar hundarna.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700"
+                 alt="Hund som vilar">
+
+            <h3>❤️ Vila och omsorg</h3>
+
+            <p>Alla hundar behöver också lugn och återhämtning.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERI -->
+
+<section class="gallery" id="galleri">
+
+    <h2>Våra fyrbenta vänner 🐾</h2>
+
+    <p>Här kan du se lite av vår vardag på hunddagiset.</p>
+
+    <div class="gallery-container">
+
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=700"
+             alt="Golden retriever">
+
+        <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=700"
+             alt="Hund ute i naturen">
+
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=700"
+             alt="Hund i gräset">
+
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700"
+             alt="Två hundar">
+
+    </div>
+
+</section>
+
+<!-- PRISER -->
+
+<section class="prices" id="priser">
+
+    <h2>Våra priser</h2>
+
+    <div class="price-container">
+
+        <div class="price-card">
+            <h3>Prova på</h3>
+            <h2>Gratis</h2>
+            <p>Träffa oss och lär känna hunddagiset.</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Enstaka dag</h3>
+            <h2>350 kr</h2>
+            <p>En flexibel dag för din hund.</p>
+        </div>
+
+        <div class="price-card">
+            <h3>Månadsplats</h3>
+            <h2>Kontakta oss</h2>
+            <p>Vi erbjuder individuella upplägg.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BOKNING -->
+
+<section class="booking" id="boka">
+
+    <h2>Boka plats för din hund 🐶</h2>
+
+    <form id="bookingForm">
+
+        <input type="text" id="owner"
+               placeholder="Ditt namn" required>
+
+        <input type="text" id="dog"
+               placeholder="Hundens namn" required>
+
+        <input type="email" id="email"
+               placeholder="Din e-post" required>
+
+        <input type="date" id="date">
+
+        <select id="service" required>
+            <option value="">Välj tjänst</option>
+            <option>Enstaka dag</option>
+            <option>Flera dagar i veckan</option>
+            <option>Månadsplats</option>
+        </select>
+
+        <button type="submit">Skicka bokningsförfrågan</button>
+
+    </form>
+
+    <p id="bookingMessage"></p>
+
+</section>
+
+<!-- KONTAKT -->
+
+<section class="contact" id="kontakt">
+
+    <h2>Kontakta oss</h2>
+
+    <p>Har du frågor? Vi hjälper dig gärna!</p>
+
+    <form id="contactForm">
+
+        <input type="text" id="contactName"
+               placeholder="Ditt namn" required>
+
+        <input type="email" id="contactEmail"
+               placeholder="Din e-post" required>
+
+        <textarea id="contactMessage"
+                  placeholder="Skriv ditt meddelande..."
+                  required></textarea>
+
+        <button type="submit">Skicka meddelande</button>
+
+    </form>
+
+    <div class="contact-info">
+        <p>📍 Stockholm, Sverige</p>
+        <p>📞 070-123 45 67</p>
+        <p>✉️ info@happypaws.se</p>
+        <p>🕒 Måndag–Fredag: 07:00–18:00</p>
+    </div>
+
+</section>
+
+<footer>
+    <h3>🐾 Happy Paws Hunddagis</h3>
+    <p>En trygg och glad dag för din bästa vän.</p>
+    <p>© 2026 Happy Paws</p>
+</footer>
+
+</body>
+</html>
